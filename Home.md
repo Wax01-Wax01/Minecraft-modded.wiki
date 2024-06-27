@@ -1,1 +1,1 @@
-Welcome to the Minecraft-modded wiki!
+# Welcome to the Minecraft wiki!
