@@ -5,7 +5,7 @@ Put this code on Python from [Minecraft](https://github.com/Wax01-Wax01/Minecraf
 **How do I move?**
 
 Key controls:
-**w** or **up** - Jump
+**w** or **jump** - Jump
 
 **a** or **left** - Move one pixel left
 
