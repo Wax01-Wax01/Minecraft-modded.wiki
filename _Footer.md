@@ -1,6 +1,6 @@
-**How do I play?**
+### **How do I play?**
 
-Put this code on Python to play.
+Put this code on Python from [Minecraft](https://github.com/Wax01-Wax01/Minecraft-modded/blob/main/Minecraft2.py) to play.
 
 **How do I move?**
 
