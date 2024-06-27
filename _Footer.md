@@ -5,6 +5,7 @@ Put this code on Python to play.
 **How do I move?**
 
 Key controls:
+
 **w** or **jump** - Jump
 
 **a** or **left** - Move one pixel left
