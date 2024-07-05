@@ -18,6 +18,7 @@
 8. Iron (⍠)
 9. Gold (⌘)
 10. Diamonds (◆)
+
 11-14. Stairs (4 Types)
 15. TNT (⚠)
 ### Invisible Blocks:
