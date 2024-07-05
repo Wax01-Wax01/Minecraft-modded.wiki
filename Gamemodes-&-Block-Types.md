@@ -5,6 +5,7 @@
 4. Bedwars
 5. Your Own Server
 6. Rock Paper Scissors
+7. Creative
 ## Block Types:
 ### Visible Blocks:
 1. Grass (▪)
@@ -17,7 +18,9 @@
 8. Iron (⍠)
 9. Gold (⌘)
 10. Diamonds (◆)
+11-14. Stairs (4 Types)
+15. TNT (⚠)
 ### Invisible Blocks:
-1. Lotteries
+1. Lotteries (Only usable in bedwars)
 2. Saplings
-3. (yeah that's it)
+3. Flint
