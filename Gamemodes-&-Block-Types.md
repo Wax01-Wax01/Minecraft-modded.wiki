@@ -20,7 +20,8 @@
 10. Diamonds (◆)
 
 11-14. Stairs (4 Types)
-15. TNT (⚠)
+
+15. TNT (⚠) (Written as text, not emoji)
 ### Invisible Blocks:
 1. Lotteries (Only usable in bedwars)
 2. Saplings
