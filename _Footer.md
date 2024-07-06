@@ -49,3 +49,39 @@ Extra: ✏️
 **Wax01-Wax01: "I have -1 diamonds :')"**
 
 **abc123: "huh? how did you get negative?"**
+
+### Q5: What is a lottery???
+
+**Answer:** You can play a lottery game with a lottery, and is used as a currency in bedwars.
+
+### Funny Moments #5:
+
+**Cocomelon: "Let's sing the ABC's! 🎶🔠"**
+
+**Wax01-Wax01: "Ok. M-I-N-E-C-R-A-F-T"**
+
+**Cocomelon: "That's clearly not the alphabet..."**
+
+**Wax01-Wax01: "M-O-D-D-E-D"**
+
+**Pinkfong: "abcdefghijklmnopqrstuvwxyz"**
+
+**Cocomelon: "Pinkfong got a perfect score!!!"**
+
+**liyongwang2018: "L-I-Y-O-N-G-W-A-N-G-2-0-1-8"**
+
+### Q6: How many lines of code does Minecraft2.py have?
+
+**Answer:** There are around 1,000 lines of code in the Python project, Minecraft2.py as of July 6th, 2024.
+
+### Funny Moments #6:
+
+**Minecraft-modded: "I'm Minecraft-modded"**
+
+**Wax01-Wax01: "That's my repo name..."**
+
+**Minecraft2.py: "I'm your Minecraft project"**
+
+**Wax01-Wax01: "And I'm a rare seed finder in Minecraft2.py on the repo, Minecraft-modded, on the user Wax01-Wax01 aka me, on GitHub :D"**
+
+**liyongwang2018: "Wax01-Wax01, come and play with me in the portal!"**
