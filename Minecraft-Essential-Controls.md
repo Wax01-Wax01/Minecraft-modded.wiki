@@ -10,11 +10,13 @@ Put this code on Python to play.
 
 Key controls:
 
-**w** or **jump** - Jump
+**w** or **jump** - Jump (It's move one pixel up if you're in creative)
 
 **a** or **left** - Move one pixel left
 
 **d** or **right** - Move one pixel right
+
+**s** or **down** - Move one pixel down (used in creative)
 
 **How do I break and place blocks???**
 
