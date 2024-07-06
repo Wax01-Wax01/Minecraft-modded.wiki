@@ -23,6 +23,7 @@
 
 15. TNT (⚠) (Written as text, not emoji)
 ### Invisible Blocks:
-1. Lotteries (Only usable in bedwars)
+1. Lotteries (It's used in bedwars as a currency)
 2. Saplings
 3. Flint
+4. Flint and Steel
