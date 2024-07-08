@@ -85,3 +85,23 @@
 **Wax01-Wax01: "And I'm a rare seed finder in Minecraft2.py on the repo, Minecraft-modded, on the user Wax01-Wax01 aka me, on GitHub :D"**
 
 **liyongwang2018: "Wax01-Wax01, come and play with me in the portal!"**
+
+### Q7: What is Wax01-Wax01's record time on Explosion Survival?
+
+**Answer:** 491 seconds.
+
+### Funny Moments #7:
+
+**Teacher: "Welcome to math class! What is 5% of 100?"**
+
+**Wax01-Wax01: "5 modulo 100 is 5."**
+
+**Teacher: "INCORRECT!!!"**
+
+**Python IDE: "Wax01-Wax01 is correct. 5 % 100 = 5"**
+
+**Teacher: "... What about '1' + '1'?"**
+
+**Wax01-Wax01 & Python IDE: "11"**
+
+**Teacher: "IT'S OBVIOUSLY TWO!!!"**
