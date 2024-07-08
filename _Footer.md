@@ -88,7 +88,7 @@
 
 ### Q7: What is Wax01-Wax01's record time on Explosion Survival?
 
-**Answer:** 491 seconds.
+**Answer:** 497 seconds.
 
 ### Funny Moments #7:
 
