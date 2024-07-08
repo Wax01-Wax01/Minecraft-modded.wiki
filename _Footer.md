@@ -105,3 +105,13 @@
 **Wax01-Wax01 & Python IDE: "11"**
 
 **Teacher: "IT'S OBVIOUSLY TWO!!!"**
+
+### Q8: Does Wax01-Wax01 commit a lot?
+
+**Answer:** Kind of.
+
+### Funny Moments #8:
+
+**ABC123SONGS: "Say ABC!"**
+
+**Wax01-Wax01: "D-E-F, I define a function to recreate ABC123SONGS :)"**
