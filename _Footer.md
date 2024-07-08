@@ -92,13 +92,13 @@
 
 ### Funny Moments #7:
 
-**Teacher: "Welcome to math class! What is 5% of 100?"**
+**Teacher: "Welcome to math class! What is 5% of 99?"**
 
-**Wax01-Wax01: "5 modulo 100 is 5."**
+**Wax01-Wax01: "5 modulo 99 is 5."**
 
 **Teacher: "INCORRECT!!!"**
 
-**Python IDE: "Wax01-Wax01 is correct. 5 % 100 = 5"**
+**Python IDE: "Wax01-Wax01 is correct. 5 % 99 = 5"**
 
 **Teacher: "... What about '1' + '1'?"**
 
