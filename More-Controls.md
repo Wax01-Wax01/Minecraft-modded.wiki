@@ -6,7 +6,7 @@
 
 **bs** or **buy something** - Lets you buy something in bedwars (only if you're in someone's base, including your own base) using lotteries as a currency.
 
-**eat** or **explode a tnt** - Explodes TNT with flint and steel. (exclusive to peaceful)
+**eat** or **explode a tnt** - Explodes TNT with flint and steel. (Exclusive to peaceful)
 
 ## Main Controls That Aren't Very Useful
 
