@@ -88,7 +88,7 @@
 
 ### Q7: What is Wax01-Wax01's record time on Explosion Survival?
 
-**Answer:** 560 seconds.
+**Answer:** 667 seconds.
 
 ### Funny Moments #7:
 
@@ -115,3 +115,39 @@
 **ABC123SONGS: "Say ABC!"**
 
 **Wax01-Wax01: "D-E-F, I define a function to recreate ABC123SONGS :)"**
+
+### Q9: Why is there a wiki?
+
+**Answer:** Because there's a Minecraft Wiki!
+
+### Funny Moments #9:
+
+**camman18: "Minecraft, but it's 2D. My only goal is to survive 10 minutes."**
+
+**camman18: "Village!"**
+
+**camman18: "Wood acquired!"**
+
+**camman18: "Why is there a floating isl- and?"**
+
+**camman18: "WHAT HAPPENED TO THE VILLAGE?!?"**
+
+**camman18: "Diamonds!"**
+
+**Viewers: "Your goal was to survive 10 minutes, not to find diamonds."**
+
+**camman18: "AH! A HOLE APPEARED RIGHT IN FRONT OF ME!"**
+
+**camman18: "I'm stranded, and I can't place blocks."**
+
+**camman18: "Where's big guy?"**
+
+**Viewers: "There's no big guy..."**
+
+**camman18: "I'M ON ONE BLOCK!!!"**
+
+**camman18: "NOOOO!!!- Wait, did I survive 10 minutes?"**
+
+**Console: "camman18 survived 599 seconds."**
+
+**camman18: "NOOOOOOOOOO!!!"**
