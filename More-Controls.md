@@ -6,6 +6,8 @@
 
 **bs** or **buy something** - Lets you buy something in bedwars (only if you're in someone's base, including your own base) using lotteries as a currency.
 
+**eat** or **explode a tnt** - Explodes TNT with flint and steel.
+
 ## Main Controls That Aren't Very Useful
 
 **gamble** - I don't know why I added this, but it's just a luck game. (Not avaliable in bedwars though)
