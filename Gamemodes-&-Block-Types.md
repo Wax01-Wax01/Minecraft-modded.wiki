@@ -7,6 +7,8 @@
 6. Rock Paper Scissors
 7. Creative
 8. Explosion Survival
+9. Survival
+10. Hard Survival
 ## Block Types:
 ### Visible Blocks:
 1. Grass (▪)
