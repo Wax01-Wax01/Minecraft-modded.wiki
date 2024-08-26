@@ -19,12 +19,21 @@
 8. Iron (⍠)
 9. Gold (⌘)
 10. Diamonds (◆)
-
-11-14. Stairs (4 Types)
-
+11. Upright Stairs (▟)
+12. Upleft Stairs (▙)
+13. Downright Stairs (▜)
+14. Downleft Stairs (▛)
 15. TNT (⚠) (Written as text, not emoji)
+16. Lucky Blocks (?)
+17. Lotteries (7)
+18. Magma (#)
 ### Invisible Blocks:
-1. Lotteries (It's used in bedwars as a currency)
+1. Lotteries (It's used in bedwars as a currency) [OUTDATED]
 2. Saplings
 3. Flint
 4. Flint and Steel
+5. Explosive Pickaxe
+6. Explosive Pickaxe (Fortune 1)
+7. Block Break (Fortune 1)
+### Other:
+1. Fireballs (!)
