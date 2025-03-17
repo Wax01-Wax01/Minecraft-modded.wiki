@@ -9,6 +9,16 @@
 8. Explosion Survival
 9. Survival
 10. Hard Survival
+
+**Possibly coming soon:**
+1. Evil Tower (Climb to the top of the tower)
+2. Red light green light (Don't move when the doll is looking, try to finish)
+3. Random World (A world where random groups of blocks appear (Thanks to WorldEdit))
+
+secret gamemodes pls dont tell anyone:
+1. pigtest
+2. 837uc41nnc39crn
+
 ## Block Types:
 ### Pre-V6 texture pack:
 ### Visible Blocks:
