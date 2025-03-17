@@ -10,6 +10,7 @@
 9. Survival
 10. Hard Survival
 ## Block Types:
+### Pre-V6 texture pack:
 ### Visible Blocks:
 1. Grass (▪)
 2. Wood (|)
@@ -39,3 +40,39 @@
 7. Block Break (Fortune 1)
 ### Other:
 1. Fireballs (!)
+
+### Post-V6 texture pack (VS Code):
+### Visible Blocks:
+1. Grass (🟩)
+2. Wood (🪵 )
+3. Leaves (🥬)
+4. Stone (🪨 )
+5. Planks (🟨)
+6. Chests (📦)
+7. Coal (🔳)
+8. Iron (⬜)
+9. Gold (🪙 )
+10. Diamonds (💎)
+11. Upright Stairs (▟|)
+12. Upleft Stairs (|▙)
+13. Downright Stairs (▜|)
+14. Downleft Stairs (|▛)
+15. TNT (💣)
+16. Lucky Blocks (❓) Generates random blocks
+17. Lotteries (🎰)
+18. Magma (🔥) Burns
+19. Water (🟦) Cancels fall damage
+20. Slime Blocks (🟢) Cancels fall damage
+21. Lava (🟧) Burns
+22. Obsidian (🌑) Formed using Water and Lava
+23. Inverters (🔃) Inverts gravity
+### Invisible Blocks:
+1. Lotteries (It's used in bedwars as a currency) [OUTDATED]
+2. Saplings
+3. Flint
+4. Flint and Steel
+5. Explosive Pickaxe
+6. Explosive Pickaxe (Fortune 1)
+7. Block Break (Fortune 1)
+### Other:
+1. Fireballs (🔴) Burns
