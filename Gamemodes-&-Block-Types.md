@@ -59,10 +59,10 @@ secret gamemodes pls dont tell anyone:
 4. Stone (🪨 )
 5. Planks (🟨)
 6. Chests (📦)
-7. Coal (🔳)
-8. Iron (⬜)
-9. Gold (🪙 )
-10. Diamonds (💎)
+7. Coal (🔳) Ore
+8. Iron (⬜) Ore
+9. Gold (🪙 ) Ore
+10. Diamonds (💎) Ore
 11. Upright Stairs (▟|)
 12. Upleft Stairs (|▙)
 13. Downright Stairs (▜|)
@@ -76,6 +76,7 @@ secret gamemodes pls dont tell anyone:
 21. Lava (🟧) Burns
 22. Obsidian (🌑) Formed using Water and Lava
 23. Inverters (🔃) Inverts gravity
+24. Moonstone (🌙) Ore
 ### Invisible Blocks:
 1. Lotteries (It's used in bedwars as a currency) [OUTDATED]
 2. Saplings
@@ -86,3 +87,8 @@ secret gamemodes pls dont tell anyone:
 7. Block Break (Fortune 1)
 ### Other:
 1. Fireballs (🔴) Burns
+### Possibly coming soon:
+1. Sunstone [Name certainty: 99%] (☀️) Ore, gives you heat resistance
+2. Starstone [Name certainty: 65%] (⭐) Ore
+3. Red Heart Stone [Name certainty: 40%] or Regen Stone [Name certainty: 50%] (❤️) Ore, gives you regen
+4. Pink Heart Stone [Name certainty: 40%] or Healing Stone [Name certainty: 50%] (🩷) Ore, heals you
