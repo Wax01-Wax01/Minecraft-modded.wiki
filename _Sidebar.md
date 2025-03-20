@@ -19,3 +19,9 @@ Check out liyongwang2018's repos!
 **Console: ERROR!!!**
 
 **Wax01-Wax01: "..."**
+
+***
+
+Want to contribute?
+
+**[Click Me!](github.com/Wax01-Wax01/Minecraft-modded)** and make a fork.
