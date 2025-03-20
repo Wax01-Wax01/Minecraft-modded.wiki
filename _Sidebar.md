@@ -1,6 +1,6 @@
 Check out liyongwang2018's repos!
 
-**[Click Me!](github.com/liyongwang2018)**
+**[Click Me!](https://github.com/liyongwang2018)**
 
 
 ***
@@ -24,4 +24,4 @@ Check out liyongwang2018's repos!
 
 Want to contribute?
 
-**[Click Me!](github.com/Wax01-Wax01/Minecraft-modded)** and make a fork.
+**[Click Me!](https://github.com/Wax01-Wax01/Minecraft-modded)** and make a fork.
