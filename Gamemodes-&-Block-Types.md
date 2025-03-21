@@ -89,6 +89,6 @@ secret gamemodes pls dont tell anyone:
 1. Fireballs (🔴) Burns
 ### Possibly coming soon:
 1. Sunstone [Name certainty: 99%] (☀️) Ore, gives you heat resistance
-2. Starstone [Name certainty: 65%] (⭐) Ore
+2. Starstone [Name certainty: 65%] (⭐) Ore, buffs lucky blocks
 3. Red Heart Stone [Name certainty: 40%] or Regen Stone [Name certainty: 50%] (❤️) Ore, gives you regen
 4. Pink Heart Stone [Name certainty: 40%] or Healing Stone [Name certainty: 50%] (🩷) Ore, heals you
