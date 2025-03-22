@@ -65,3 +65,41 @@ Want to contribute?
 Want to see what this game used to look like?
 
 Click the link: **[OLD REPO](https://github.com/Wax01-Wax01/Minecraft)**
+
+***
+
+### Funny Moments #3:
+
+**liyongwang2018: 🟩**
+
+**Wax01-Wax01: 🪵**
+
+**randomuser: um why we sending emojis?**
+
+**Wax01-Wax01: They're actually blocks in my Minecraft game.**
+
+**randomuser2: it emoji**
+
+**randomuser3 & randomuser4 & randomuser5: i agree**
+
+**Wax01-Wax01: pls no bots**
+
+**Wax01-Wax01: \*uses ban hammer\***
+
+**randomuser6: 5 down, 99999999995 left**
+
+**liyongwang2018: 🥬**
+
+**randomuser7-100: no emoji**
+
+**Wax01-Wax01: hmm, lemme add some lines...**
+
+**Wax01-Wax01: Line -2: if username.__contains__('randomuser')**
+
+**Wax01-Wax01: Line -1: print('This account has been banned.')** (There should be an indent)
+
+**Wax01-Wax01: Line 0 : exit(69420)** (There should be an indent)
+
+**Console: 100000000000 ban notifications received!**
+
+**Wax01-Wax01: at least it's better than 100000000000 bots...**
