@@ -59,3 +59,9 @@ Want to contribute?
 **Wax01-Wax01: \*bans V1user\***
 
 **guywhokeepsupwithupdates: PERFECT TIME TO LEAK!!!**
+
+***
+
+Want to see what this game used to look like?
+
+Click the link: **[OLD REPO](https://github.com/Wax01-Wax01/Minecraft)**
