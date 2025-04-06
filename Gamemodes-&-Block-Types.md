@@ -14,6 +14,8 @@
 **Possibly coming soon:**
 1. Evil Tower (Climb to the top of the tower)
 2. Random World (A world where random groups of blocks appear (Thanks to WorldEdit))
+3. Parkour Civilization
+4. Tic-Tac-Toe
 
 secret gamemodes pls dont tell anyone:
 1. pigtest
